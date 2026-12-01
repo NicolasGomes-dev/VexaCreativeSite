@@ -49,7 +49,7 @@ export function SiteFooter() {
           <span className="font-semibold text-white">
             Vexa Agência de Marketing
           </span>
-          . Social Media & Desenvolvimento Web.
+          . Marketing & Tecnologia.
         </p>
 
         {/* Redes */}
