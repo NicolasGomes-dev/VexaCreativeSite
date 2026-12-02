@@ -18,11 +18,15 @@ const socials = [
     label: "WhatsApp",
     href: "https://wa.me/5562985403863",
   },
+  
+  /*
   {
     icon: LinkedinIcon,
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/nicolasg-dev/",
   },
+
+  */
 ]
 
 export function SiteFooter() {

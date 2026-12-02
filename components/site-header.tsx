@@ -1,3 +1,4 @@
+
 "use client"
 
 import { useState } from "react"
@@ -27,22 +28,7 @@ const navLinks = [
   {
     label: "Planos",
     href: "#planos",
-    dropdown: [
-      {
-        label: "Freelancer Video",
-        href: "/planos/freelancer-video",
-      },
-      {
-        label: "Gestão de Redes Sociais",
-        href: "/planos/gestao-redes-sociais",
-      },
-      {
-        label: "Desenvolvimento de Site",
-        href: "/planos/desenvolvimento-site",
-      },
-    ],
   },
-  { label: "Vídeos", href: "#videos" },
   { label: "Contato", href: "#contato" },
 ]
 
@@ -68,10 +54,7 @@ export function SiteHeader() {
         {/* Menu Desktop */}
         <nav className="hidden items-center gap-10 md:flex">
           {navLinks.map((link) => (
-            <div
-              key={link.href}
-              className="group relative"
-            >
+            <div key={link.href} className="group relative">
               <a
                 href={link.href}
                 className="
@@ -105,8 +88,8 @@ export function SiteHeader() {
                 />
               </a>
 
-              {/* Dropdown Serviços */}
-              {link.dropdown && (
+              {/* Dropdown apenas para Serviços */}
+              {link.label === "Serviços" && link.dropdown && (
                 <div
                   className="
                     invisible
@@ -225,8 +208,8 @@ export function SiteHeader() {
                   {link.label}
                 </a>
 
-                {/* Submenu Mobile */}
-                {link.dropdown && (
+                {/* Submenu Mobile apenas para Serviços */}
+                {link.label === "Serviços" && link.dropdown && (
                   <div className="ml-4 border-l border-border/60 pl-2">
                     {link.dropdown.map((item) => (
                       <a
